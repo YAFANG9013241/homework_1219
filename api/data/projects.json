@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "taskflow-mini",
+    "title": "TaskFlow 輕量任務看板",
+    "category": "Web 應用",
+    "year": "2026",
+    "status": "已完成",
+    "role": "全端開發 / 介面設計",
+    "summary": "專為個人與小型專案設計的清爽待辦看板，支援分類標籤、優先級標記與快速篩選。",
+    "description": "這是一個範例專案，用來展示如何透過 React 建立流暢的卡片操作介面，並搭配 Python FastAPI 提供結構化資料 API。未來你可以直接替換這份 JSON 的文字與 public/images/ 裡的封面圖片。",
+    "highlights": [
+      "清爽淺色系卡片設計與直覺的狀態切換",
+      "前後端分離架構，資料由 FastAPI REST API 供應",
+      "支援桌面與手機 RWD 自適應排版"
+    ],
+    "tags": ["React", "FastAPI", "Tailwind CSS"],
+    "image": "/images/project-taskflow.svg",
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/your-username/your-repo",
+    "featured": true
+  },
+  {
+    "slug": "csv-insight-cli",
+    "title": "CSV 資料健檢小工具",
+    "category": "Python 工具",
+    "year": "2026",
+    "status": "已完成",
+    "role": "Python 開發",
+    "summary": "快速掃描 CSV 檔案的缺漏值、重複資料與欄位型別，一鍵輸出清楚的統計摘要。",
+    "description": "日常整理表格常遇到格式混亂或漏填欄位。這個範例專案示範如何用簡潔的 Python 邏輯把繁瑣的檢查自動化，並在網頁上呈現檢驗指標與摘要卡片。",
+    "highlights": [
+      "自動偵測缺漏值、重複列與數值異常範圍",
+      "清楚列出每個欄位的資料型別與分布比例",
+      "零複雜依賴，程式碼結構容易閱讀與擴充"
+    ],
+    "tags": ["Python", "自動化", "FastAPI"],
+    "image": "/images/project-csv.svg",
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/your-username/your-repo",
+    "featured": true
+  },
+  {
+    "slug": "expense-pulse",
+    "title": "ExpensePulse 記帳視覺化",
+    "category": "資料視覺化",
+    "year": "2026",
+    "status": "開發中",
+    "role": "前端視覺化 / 資料整理",
+    "summary": "將每月日常開銷轉換為易讀的分類長條圖與趨勢摘要，快速掌握花費重心。",
+    "description": "透過簡化的色彩層次與清楚的數值標示，讓個人財務報表不再擁擠難讀。這個佔位作品示範了資料視覺化卡片與詳情頁的呈現方式。",
+    "highlights": [
+      "按月份與消費類別彙整支出比例",
+      "使用低彩度高對比配色，長時間瀏覽也舒適",
+      "預留未來串接雲端資料庫的 API 格式"
+    ],
+    "tags": ["Python", "React", "資料分析"],
+    "image": "/images/project-expense.svg",
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/your-username/your-repo",
+    "featured": false
+  },
+  {
+    "slug": "markdown-note-hub",
+    "title": "NoteHub 學習筆記站",
+    "category": "Web 應用",
+    "year": "2025",
+    "status": "已完成",
+    "role": "全端開發",
+    "summary": "整理 Python、網頁開發與部署心得的輕量筆記庫，強調閱讀舒適度與標籤索引。",
+    "description": "針對閱讀體驗最佳化的文字排版作品範例，使用穩定的字級比例、留白節奏與分類標籤，幫助讀者快速找到想看的技術筆記。",
+    "highlights": [
+      "高可讀性的行高、字距與段落寬度設定",
+      "支援多標籤快速交叉篩選",
+      "靜態資源輕量，載入速度極快"
+    ],
+    "tags": ["React", "Tailwind CSS", "Markdown"],
+    "image": "/images/project-notes.svg",
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/your-username/your-repo",
+    "featured": false
+  },
+  {
+    "slug": "image-batch-resizer",
+    "title": "批次圖片整理腳本",
+    "category": "Python 工具",
+    "year": "2025",
+    "status": "已完成",
+    "role": "腳本設計",
+    "summary": "將大量螢幕截圖與照片統一縮放尺寸、轉換格式並依日期重新命名。",
+    "description": "適合在準備作品集或寫文章前快速處理圖片資源的自動化腳本範例。減少重複手動改檔名與壓縮圖片的時間。",
+    "highlights": [
+      "支援統一輸出寬度與等比例縮放",
+      "自動套用日期與流水號命名規則",
+      "保留原始檔案備份，避免誤覆蓋"
+    ],
+    "tags": ["Python", "自動化", "CLI"],
+    "image": "/images/project-images.svg",
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/your-username/your-repo",
+    "featured": false
+  },
+  {
+    "slug": "weather-card-kit",
+    "title": "Minimal UI 天氣卡片組",
+    "category": "UI 設計",
+    "year": "2025",
+    "status": "原型",
+    "role": "介面設計 / 前端切版",
+    "summary": "一套專注於資訊層級與留白比例的淺色系天氣與日常小工具元件設計。",
+    "description": "展示如何用極簡的線條、柔和陰影與清楚的字重對比，讓單一卡片同時呈現關鍵溫度、天氣狀態與未來幾小時預報。",
+    "highlights": [
+      "統一的間距系統與圓角規範",
+      "高辨識度的資訊層級，一眼抓到重點",
+      "容易複製到其他 React + Tailwind 專案"
+    ],
+    "tags": ["UI 設計", "Tailwind CSS", "React"],
+    "image": "/images/project-weather.svg",
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/your-username/your-repo",
+    "featured": false
+  }
+]

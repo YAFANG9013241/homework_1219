@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECFEFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <filter id="sh5" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg5)"/>
+  <circle cx="670" cy="400" r="140" fill="#CFFAFE" opacity="0.75"/>
+  <circle cx="140" cy="90" r="110" fill="#A5F3FC" opacity="0.35"/>
+  <!-- Back Card Stack -->
+  <rect x="150" y="102" width="490" height="296" rx="18" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1.5" transform="rotate(-3 395 250)"/>
+  <g filter="url(#sh5)">
+    <rect x="122" y="96" width="556" height="308" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <!-- Grid of Photos -->
+  <rect x="154" y="132" width="150" height="106" rx="12" fill="#ECFEFF" stroke="#BAE6FD"/>
+  <circle cx="192" cy="164" r="12" fill="#06B6D4" opacity="0.4"/>
+  <path d="M162 226l36-42 28 30 22-22 46 34H162z" fill="#67E8F9"/>
+  <rect x="325" y="132" width="150" height="106" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <circle cx="362" cy="164" r="12" fill="#3B82F6" opacity="0.35"/>
+  <path d="M333 226l40-44 26 28 24-26 42 42H333z" fill="#93C5FD"/>
+  <rect x="496" y="132" width="150" height="106" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <circle cx="534" cy="164" r="12" fill="#10B981" opacity="0.35"/>
+  <path d="M504 226l34-36 30 28 24-28 46 36H504z" fill="#6EE7B7"/>
+  <!-- Bottom Progress Pipeline -->
+  <rect x="154" y="266" width="492" height="104" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="180" y="290" width="130" height="10" rx="5" fill="#0F172A"/>
+  <rect x="180" y="314" width="440" height="12" rx="6" fill="#E2E8F0"/>
+  <rect x="180" y="314" width="336" height="12" rx="6" fill="#0891B2"/>
+  <rect x="180" y="340" width="84" height="8" rx="4" fill="#64748B"/>
+  <rect x="556" y="340" width="64" height="8" rx="4" fill="#0891B2"/>
+</svg>
